@@ -48,3 +48,7 @@ curl -X DELETE http://localhost:8080/appointments/1
 ## Not done
 
 Authentication, doctor working hours, pagination, reports, API docs.
+
+## Next steps
+
+Add authentication first, then doctor working hours and an availability endpoint, then pagination.
