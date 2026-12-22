@@ -1,5 +1,4 @@
-@'
-# BookMyDOC Appointment Booking API
+﻿# BookMyDOC Appointment Booking API
 
 Java 17+, Spring Boot 3.5.16, PostgreSQL 17, Maven, Flyway.
 
@@ -49,4 +48,3 @@ curl -X DELETE http://localhost:8080/appointments/1
 ## Not done
 
 Authentication, doctor working hours, pagination, reports, API docs.
-'@ | Set-Content -Encoding utf8 README.md
