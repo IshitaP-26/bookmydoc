@@ -1,6 +1,6 @@
 ﻿# BookMyDOC Appointment Booking API
 
-Java 17+, Spring Boot 3.5.16, PostgreSQL 17, Maven, Flyway.
+Java 25, Spring Boot 4.2.1, PostgreSQL 17, Maven, Flyway.
 
 ## Run
 
